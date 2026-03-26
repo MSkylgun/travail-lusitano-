@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(135deg, #fffaf0 0%, #fef5e7 100%);
+    color: #2d1b12;
+    min-height: 100px;
+    padding: 60px 20px;
+}
+
+.page-title {
+    text-align: center;
+    font-weight: 700;
+    color: #4a2c1a;
+}
+
+.avis {
+    background: white;
+    border-radius: 20px;
+    padding: 28px;
+    margin-bottom: 32px;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.282);
+}
+
+.avis:hover {
+    transform: scale(1.05);
+   
+}
+
+.avis-header img {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fffaf0;
+
+}
+
+
+.name {
+    font-size: large;
+    color: #3c2a1f;
+}
+
+.date {
+    font-size: small;
+    color: #8b6f5a;
+    margin-top: 2px;
+}
+
+.etoile {
+    margin: 16px 0 18px;
+
+}
+
+.etoile {
+    font-size:larger;
+    color: #8b6f5a;
+    font-weight: 500;
+}
+
+.title {
+    font-size: large;
+    font-weight: 700;
+    color: #4a2c1a;
+    margin-bottom: 12px;
+}
+
+.message {
+    color: #3f2e22;
+}
+

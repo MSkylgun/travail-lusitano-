@@ -1,0 +1,109 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background-color:#f4f4f4;
+}
+
+/* MENU */
+.menu{
+font-family: "Times New Roman", Times, serif;
+background:linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent), rgb(223, 148, 87);
+padding:15px;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.menu ul{
+list-style:none;
+display:flex;
+justify-content:center;
+gap:30px;
+margin:0;
+padding:0;
+}
+
+.menu a{
+text-decoration:none;
+color:white;
+font-size:18px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:black;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:40px;
+    background:linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent), rgb(223, 148, 87);
+    color:white;
+}
+
+/* SECTION */
+.reservation{
+    font-family: "Times New Roman", Times, serif;
+    width:80%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align:center;
+}
+
+/* FORMULAIRE */
+label{
+    display:block;
+    margin-top:15px;
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+/* BOUTON */
+button{
+    font-family: "Times New Roman", Times, serif;
+    margin-top:20px;
+    padding:12px;
+    width:100%;
+    background:linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent), rgb(223, 148, 87);
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.8;
+}
+
+/* MESSAGE */
+.message{
+    margin-top:20px;
+    text-align:center;
+    font-weight:bold;
+    color:green;
+    display:none;
+}
+
+/* FOOTER */
+footer{
+    font-family: "Times New Roman", Times, serif;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent), rgb(223, 148, 87);
+    color:white;
+    margin-top:40px;
+}

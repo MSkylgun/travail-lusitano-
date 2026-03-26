@@ -1,0 +1,85 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f7f5;
+    color:#333;
+}
+
+header{
+    text-align:center;
+    padding:40px;
+    background:linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent), rgb(223, 148, 87);
+    color:white;
+}
+
+/* MENU */
+.menu{
+font-family: "Times New Roman", Times, serif;
+background:linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent), rgb(223, 148, 87);
+padding:15px;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.menu ul{
+list-style:none;
+display:flex;
+justify-content:center;
+gap:30px;
+margin:0;
+padding:0;
+}
+
+.menu a{
+text-decoration:none;
+color:white;
+font-size:18px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:black;
+}
+
+.services{
+    font-family: "Times New Roman", Times, serif;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+.service{
+    background:white;
+    width:280px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+    padding:20px;
+    transition:0.3s;
+}
+
+.service:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 40px rgba(0, 0, 0, 0.397);
+}
+
+.service img{
+    width:100%;
+    border-radius:12px;
+}
+
+.service h2{
+    margin-top:15px;
+    color:rgb(223, 148, 87);
+}
+
+footer{
+    font-family: "Times New Roman", Times, serif;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent), rgb(223, 148, 87);
+    color:white;
+}

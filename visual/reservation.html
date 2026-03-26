@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Réservation</title>
+
+<link rel="stylesheet" href="reservation.css">
+<link rel="icon" href="https://th.bing.com/th/id/OIP.dFYvHyc152Suw1IKmvIDCwHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3">
+
+</head>
+
+<body>
+
+<header>
+<!-- MENU -->
+<nav class="menu">
+    <ul>
+        <li><a href="travail-lusitano.html">Acceuil</a></li>
+        <li><a href="Lesprix.html">Nos prix</a></li>
+        <li><a href="Nos-services.html">Nos services</a></li>
+        <li><a href="avis.html">Avis</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="reservation.html">Réservation</a></li>
+    </ul>
+</nav>
+
+</header>
+
+<section class="reservation">
+
+<h2>Réservez votre massage</h2>
+
+<form onsubmit="return reserver()">
+<!-- reservation  -->
+<label>Nom :</label>
+<input type="text" required>
+
+<label>Jour :</label>
+<select required>
+    <option>Lundi</option>
+    <option>Mardi</option>
+    <option>Mercredi</option>
+    <option>Jeudi</option>
+    <option>Vendredi</option>
+    <option>Samedi</option>
+    <option>Dimanche</option>
+</select>
+
+<label>Heure :</label>
+<select required>
+    <option>10:00</option>
+    <option>11:00</option>
+    <option>14:00</option>
+    <option>15:00</option>
+    <option>16:00</option>
+</select>
+
+<button type="submit">Réserver</button>
+
+</form>
+
+<div class="message" id="message">
+    Merci pour votre réservation !
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 - Massage et bien-être</p>
+</footer>
+
+<script>
+function reserver() {
+    document.getElementById("message").style.display = "block";
+    return false;
+}
+</script>
+
+</body>
+</html>
